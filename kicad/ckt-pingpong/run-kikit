@@ -1,0 +1,3 @@
+#!/bin/bash
+
+kikit panelize -p ckt-pingpong-array.json ckt-pingpong.kicad_pcb ckt-pingpong-array.kicad_pcb
