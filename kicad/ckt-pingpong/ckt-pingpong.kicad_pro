@@ -59,7 +59,32 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|105145000|107765000|7bb1f043-e39c-59ef-99fc-4d22ba0c589b|ca2aeb2a-416e-553e-bbd4-db77ba3ccc10",
+          "Isn't actually a problem and not a lot of room to start moving stuff down there"
+        ],
+        [
+          "lib_footprint_mismatch|101015000|113260000|7bb1f043-e39c-59ef-99fc-4d22ba0c589b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|102855500|78798000|5578d11f-801d-5262-91c1-a5f7b42eaf6a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|121924000|106828000|c20f56c1-526a-5c62-838d-5de6df058211|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|191203960|101830090|a8750273-1cf9-5e73-9f75-954e0328d7cf|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|191203960|114276090|bdcd2384-94ca-5766-a2dd-6e58d3789b92|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
