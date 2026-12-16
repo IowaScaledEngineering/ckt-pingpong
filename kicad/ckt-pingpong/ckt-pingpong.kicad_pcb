@@ -19204,46 +19204,6 @@
 		(uuid "c554ed8e-878f-4dd4-9ea3-598694ddac13")
 	)
 	(gr_line
-		(start 95.127 65.127)
-		(end 95.127 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a588e647-e1e6-5760-91fc-1074b5724e96")
-	)
-	(gr_line
-		(start 95.127 128.373)
-		(end 113.923 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6f5ada86-8e28-5048-85bd-300fac8a3b00")
-	)
-	(gr_line
-		(start 113.923 128.373)
-		(end 113.923 138.533)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "7d47ea91-40ff-506c-b664-62a4c931674f")
-	)
-	(gr_line
-		(start 113.923 138.533)
-		(end 177.677 138.533)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "7f9ba57f-1e6f-5c3b-ad2c-596f546f52fb")
-	)
-	(gr_line
 		(start 128.655 68.302)
 		(end 130.306 69.953)
 		(stroke
@@ -19282,116 +19242,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "6b425493-879d-5cc2-b197-2d7d239b1a40")
-	)
-	(gr_line
-		(start 177.677 128.373)
-		(end 196.473 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a030443b-b076-5d8b-a57d-90d7d21067f7")
-	)
-	(gr_line
-		(start 177.677 138.533)
-		(end 177.677 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "aedd3fa6-49d3-5fcb-8f2b-f8a321bb7b5e")
-	)
-	(gr_line
-		(start 196.473 65.127)
-		(end 95.127 65.127)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a19d3ba4-aace-5255-90e2-616b03fd3f73")
-	)
-	(gr_line
-		(start 196.473 128.373)
-		(end 196.473 65.127)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "725753b8-1019-515c-9150-0ae6599087a6")
-	)
-	(gr_line
-		(start 95.127 128.373)
-		(end 113.923 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "f9466398-f3e0-5cf0-b806-5484bd3466a1")
-	)
-	(gr_line
-		(start 113.923 128.373)
-		(end 113.923 138.533)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "7af9096b-b17c-5e95-a647-0932d00288cd")
-	)
-	(gr_line
-		(start 113.923 138.533)
-		(end 177.677 138.533)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "2517a994-1612-5a7d-9bed-290b7bd01016")
-	)
-	(gr_line
-		(start 177.677 128.373)
-		(end 196.473 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "4e0297c9-4144-52e9-9365-ee65b8d09c6f")
-	)
-	(gr_line
-		(start 177.677 138.533)
-		(end 177.677 128.373)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "2eff8f36-9494-5872-9aca-9fc9983977c0")
-	)
-	(gr_line
-		(start 196.473 65.127)
-		(end 95.127 65.127)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "e06283ab-a7ae-5ccf-8305-85e81d215d98")
-	)
-	(gr_line
-		(start 196.473 128.373)
-		(end 196.473 65.127)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(layer "B.SilkS")
-		(uuid "463c33b6-ff0f-5f24-b7cb-75edf4f34fb2")
 	)
 	(gr_line
 		(start 95 65)
@@ -19557,34 +19407,10 @@
 			(justify left top)
 		)
 	)
-	(gr_text "CKT-PINGPONG v2.0"
-		(at 139.831 114.403 0)
+	(gr_text "The Motorman\nCKT-PINGPONG v2.0\nCC BY-SA ©2027\nwww.iascaled.com"
+		(at 139.958 114.53 0)
 		(layer "F.SilkS")
 		(uuid "4c6bc2d4-4cbd-5573-929b-2b59ccbdb933")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "CC BY-SA (C) 2027"
-		(at 139.831 116.181 0)
-		(layer "F.SilkS")
-		(uuid "a4ce451a-fe6e-5b5b-80f4-8e9daaba2e36")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "www.iascaled.com"
-		(at 139.831 117.705 0)
-		(layer "F.SilkS")
-		(uuid "1c6c73a5-d9da-5a36-b22f-ee3f703d149c")
 		(effects
 			(font
 				(size 0.8 0.8)
